@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 20th Birthday, Roisy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #141416;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f1ed;
+      --muted: #9a9690;
+      --accent: #d8c3a5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.25rem 4rem;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+    }
+
+    .date-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(216, 195, 165, 0.28);
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      margin-bottom: 1.4rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.4rem, 7vw, 3.6rem);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    h1 span {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .subtitle {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .tab-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 500;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2.25rem 1.85rem;
+      min-height: 280px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .letter-panel {
+      display: none;
+      flex-direction: column;
+      gap: 1.25rem;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .letter-panel.active {
+      display: flex;
+    }
+
+    .letter-label {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+
+    .letter-body {
+      font-size: 0.98rem;
+      color: #e4e0d8;
+      font-weight: 300;
+      white-space: pre-line;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.75rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 2.25rem 1rem 3rem;
+      }
+      .card {
+        padding: 1.75rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="date-badge">December 22</div>
+      <h1>Happy 20th Birthday, <span>Roisy</span></h1>
+      <p class="subtitle">A quiet archive of every year I get to celebrate you.</p>
+    </header>
+
+    <nav class="tabs" aria-label="Birthday letters by year">
+      <button class="tab-btn" data-target="tab-2024">2024</button>
+      <button class="tab-btn" data-target="tab-2025">2025</button>
+      <button class="tab-btn active" data-target="tab-2026">2026</button>
+      <button class="tab-btn" data-target="tab-promise">My Promise</button>
+    </nav>
+
+    <main class="card">
+      <!-- 2024 LETTER -->
+      <section id="tab-2024" class="letter-panel">
+        <h2 class="letter-label">2024 — Where it grew</h2>
+        <div class="letter-body">Happy Birthday to the love of my life🎉🥳😊💍 Today marks a special day, a day to celebrate the most incredible person I've ever met – Roisy😁😍...
+
+From the moment I met you, I knew you were someone extraordinary (Amazing)💍🤍. Your sparkling eyes, bright smile, and infectious laugh captured my heart in an instant babe🫂💍. Every moment with you has been a gift, filled with laughter, adventure, and unconditional love❤️.
+
+Trust me babe You're the sunshine that brightens up my day and the stars that light up my night.🤍🤍💍 You're my rock, my partner, and my best friend. Your kindness, empathy, and generosity inspire me to be a better person💍🫂🤍😊🥳🎉
+
+As we celebrate another year of life, I promise to cherish, support, and adore you even more❤️🎉🥳🥳. I vow to create unforgettable memories, laugh together until our sides ache, and build a future filled with love, joy, and adventure babe 🤍🫂🫂.
+
+Here's to another incredible year of life, love, and happiness together! I love you more than words can express pls mama live it to the fullest Ohkay 🤍🤍💍❤️.
+
+Babe 😌🥹May God bless you with an abundance of love, joy, and happiness on your special day and always🫂. May His divine guidance and protection be upon you, now and forever🩷🩷.
+
+I pray that this new year of life brings you closer to your dreams, and that your heart's desires are fulfilled❤️💛🎉. May you continue to shine brightly, touching the lives of everyone around you with your love, kindness, and generosity💥🎉❤️.
+
+May our love continue to grow stronger with each passing day, and may we always find joy in each other's company. I pray for many more adventures, laughter-filled moments, and quiet nights spent together💥✨🌟🌟💘💝
+On your birthday and always, I ask that God's blessings, favor, and grace be upon you. May you feel loved, cherished, and celebrated today and every day in Jesus name babe 🫂🫂💘💘
+I know God gave me you as my blessing blessing babe 💝💝😌my biggest flex babe 💝💝🥳
+
+I love you more than words can say. Happy Birthday Mama💘
+Happy Birthday, my darling🫂
+Happy Birthday iyawo mi 🤩
+Happy Birthday my queen 👑
+Happy Birthday my world🌍
+Happy Birthday idunnu mi 😁
+Happy Birthday Babe 💝💝
+Happy Birthday sunshine 💥🌟
+Happy birthday My Main bro💝
+Happy Birthday bestie ❤️💛
+Happy Birthday Roisy💝💝💝
+
+May your new age be full of blessings, laughter, joy and all.that accompany peace babe💛💝💥🌟😊
+
+Happy Birthday Love ❤️💘</div>
+      </section>
+
+      <!-- 2025 LETTER -->
+      <section id="tab-2025" class="letter-panel">
+        <h2 class="letter-label">2025 — Another chapter</h2>
+        <div class="letter-body">To My December Queen🥹✨
+My Dearest Ife mi 🩷,
+My Obim🤍
+Alàyó mi☺️
+Adunni 😭
+Ayé mi 🩶
+Olólúfe mi♥️
+Olórí mí😭😭
+God Abeg 🥹
+You've been a lot of sweet wonderful things to me babe 🥹🤍
+
+The best soul I've met 🥹😭
+
+My pride 🤍
+My treasure🤍
+Mine🤍
+
+Happy Birthday Baby girl 🥹🥹✨
+
+Today, the 22nd of December, is not just a date on the calendar🗓️, it is the day the world was gifted with your presence✨
+. As you mark this new age mama✨, my heart is overflowing with gratitude to God for creating a masterpiece like you fr🥹.
+
+Arèwà mì 🩷, as you turn plus one today, I commit your life into God's hands. May the lines fall in pleasant places for you🙏♥️. I pray that this new year brings you unexpected favors, divine open doors, and joy that has no end✨🤍. May you walk in wisdom, and may every secret prayer in your heart be answered speedily🥹🤍. You shall not stumble, and your light will never go dim in Jesus name...🥹✨🙏🤍
+
+I promise to stand by you through every season🫂, to be your biggest cheerleader✨✨, and to love you more with every passing second🥲😚. You are my world🤍, my princess✨, and my everything🩷🌐. 
+
+Life makes sense because I am doing it with you Blessing 🤍🫂
+
+My Odódó💐🌹🌸, as you celebrate today😏
+Know that this is just the beginning ohhkay.
+You will celebrate many more years in sound health and abundant wealth ohhKay🤍. 
+
+Sickness will not know your dwelling🫂, and sorrow will be far from you♥️
+
+We will grow gray together🩶🩶, looking back at today as one of the many beautiful milestones in a long, happy life🌹♥️.
+Enjoy your day, my Queen. The world is yours e hear.
+With undying love,
+
+I love you soooo much baby🤍
+May this new phase be full of joy and happiness 🤍♥️
+
+Your man🩶
+Oluwafemi David Ayomide 💐
+
+This past year your presence in my life has brought me happiness 😭😭
+
+You're smart🥹
+Lovely🥹
+Soo selfless 😭
+So Beautiful 🥹
+God-fearing 🤍
+You've been a mother to me 😭🤍
+You're amazing 🥹
+You're funny 🥹
+Cute🥹
+Adorable 🥹
+
+Mama, life is just better cause I'm with you 🥹😭
+
+My Gangstar almost forgot 🤭🤍
+I look forward to another wonderful year together babe 🫂☺️♥️
+
+I'll probably write a book telling the whole world how much wonderful, sweet, amazing, gorgeous, intelligent, enduring, loving, tantalizing 🤭 of a person you are🥹🤍🌸
+
+No amount of words babe 
+No amount of words😭
+
+[12/22/2025, 3:43 AM] David: The person my heart fills with joy when I walk down that hostel road cause I know what goodness waits for me 🥹
+
+I know the joy of love cause of you babe
+I appreciate you sooo much 🥹🤍
+Hope my text is not too much 🤭🤭
+
+Mama🫂
+Being with you feels like finally finding the rhythm to my favorite song. Every moment we spend together is a spark of pure joy that lingers long after we part✨. Your laughter is my sanctuary, and your presence is the peace I never knew I was searching for. I adore you🤍
+
+Our connection is an all-consuming fire, a beautiful ache that burns through the noise of the world. When we are together, time fractures and disappears ajeh🤭 there is only the frantic pulse of my heart and the desperate, electric gravity pulling me toward you on always. You aren’t just a part of my life babe🫂,you are the storm that redefined my entire soul. I am utterly, hopelessly lost in you, and I never want to be found.........</div>
+      </section>
+
+      <!-- 2026 LETTER -->
+      <section id="tab-2026" class="letter-panel active">
+        <h2 class="letter-label">2026 — Chapter 20</h2>
+        <div class="letter-body">Happy 20th Birthday to My Dearest December Queen, Roisy 🥹✨👑
+Today, the 22nd of December, isn’t just another date on the calendar🗓️ it’s the day you officially leave the teen club and step into Chapter 20 yeupp, looking way too fine for my own good fr🥹🤍. Honestly, God really took His time creating a masterpiece like you, babe🫂. 
+From that very first moment I met you, your sparkling eyes, bright smile, and that stare you've got l, captured my heart in an instant and somehow, you still have me completely hooked like it’s day one. Walking down that hostel road just knowing the goodness waiting for me? Still one of my favorite feelings in the world, Blessing 🤍🫂.
+
+Ife mi 🩷
+My Obim 🤍
+Alàyò mi ☺️
+Adunni 😭
+Ayé mi 🩶
+Olólúfe mi ♥️
+Olórí mí 😭😭
+Arèwà mì 🩷
+Ìdùnnú mi 😁
+Òdòdó 💐🌹🌸
+Ìyàwó mi 🤩
+
+Only God knows how I even get this lucky? You’re smart, selfless, gorgeous, God-fearing, funny, adorable, and yes, dangerously tantalizing🤭🤍. You’re my rock, my peace, my safe space, my biggest flex, my main bro, and my favorite Gangstar all rolled into one tiny, perfect package 🫂. Being with you feels like finding the rhythm to my favorite song—when we’re together, time fractures and disappears, the noise of the world fades out, and it’s just me losing myself in you all over again. I don’t ever want to be found, mama. No amount of words could ever capture how deeply I adore you (though I’m definitely still writing that book one day).
+
+As you step into your 20s, I commit your life into God’s hands 🙏♥️. May the lines fall in pleasant places for you. I pray that this new decade brings you unexpected favors, divine open doors, wisdom, soft life, and joy that never runs dry ✨🤍. May every secret prayer in your heart be answered speedily. Sickness will not know your dwelling, sorrow will be far from you, and your light will never go dim, in Jesus’ name 🥹✨🙏🤍.
+Know that this is just the beginning, ohhKay? You will celebrate many more years in sound health and abundant wealth. I promise to keep standing by you through every season, to be your loudest cheerleader, to spoil you as much as I can, and to love you more with every passing second 🫂♥️. We are going to grow gray together 🩶, laughing until our sides ache and looking back at your 20th birthday as just one of the many beautiful milestones in a long, happy life.
+Enjoy every single second of your day, my Queen. The world is yours, e hear? Live it to the fullest, ohhkay—and save some cake for your man 🤍💍.
+
+Happy 20th Birthday, Roisy 💝
+Happy 20th Birthday, my Princess ✨
+Happy 20th Birthday, my treasure 🤍
+Happy 20th Birthday, my world 🌍
+Happy 20th Birthday, Ife mi 🩷
+I love you more than words can ever express.
+Forever obsessed with you,
+Your man 🩶
+Oluwafemi David Ayomide 💐</div>
+      </section>
+
+      <!-- PROMISE -->
+      <section id="tab-promise" class="letter-panel">
+        <h2 class="letter-label">My Promise</h2>
+        <div class="letter-body">Here is my promise to you for 2027 and beyond: to keep showing up for you with patience, laughter, and honesty. To celebrate your wins loudly, hold you gently on the hard days, and never stop being grateful that I get to love you....</div>
+      </section>
+    </main>
+
+    <footer>
+      Made with love for your day.
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.letter-panel');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.getAttribute('data-target');
+
+        buttons.forEach((b) => b.classList.remove('active'));
+        panels.forEach((p) => p.classList.remove('active'));
+
+        btn.classList.add('active');
+        const targetPanel = document.getElementById(targetId);
+        if (targetPanel) {
+          targetPanel.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
